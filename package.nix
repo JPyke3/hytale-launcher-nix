@@ -2,8 +2,8 @@
 
 let
   # === AUTO-UPDATE MARKERS - DO NOT MODIFY FORMAT ===
-  version = "2026.11.23-8717529";
-  sha256 = "sha256-O3zvbjx31iYSusNPElsoishnzoUkxjeGvljRHrFNtM8=";
+  version = "2026.12.03-bbec887";
+  sha256 = "sha256-OKUDciNlI/EMmYgwWbaOxDO+zBUuj32/FKzQtptRPaQ=";
   # === END AUTO-UPDATE MARKERS ===
 
   pname = "hytale-launcher";
